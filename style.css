@@ -1,0 +1,17 @@
+body {
+    background-color: #FFF8F0;
+    color: #4B2E2B;
+}
+
+nav {
+    background-color: #4B2E2B;
+    color: white;
+}
+
+nav .nav-link {
+    color: white;
+}
+
+.hero .top {
+    display: flex;
+}
